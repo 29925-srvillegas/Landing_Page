@@ -1,0 +1,184 @@
+body, html {
+    height: 100%;
+    padding: 0;
+    margin: 0;
+}
+
+:root {
+    --navbar-height: 64px; /* adjust if you change navbar padding/logo */
+}
+
+body {
+    position: relative;
+    color: #fff;
+    overflow-x: hidden;
+    min-height: 100vh;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: -1;
+}
+
+.background-video {
+    position: fixed;
+    top: var(--navbar-height);
+    left: 0;
+    width: 100%;
+    height: calc(100vh - var(--navbar-height)); /* full viewport height minus navbar */
+    z-index: -2;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .background-video {
+        display: none;
+    }
+    
+    body {
+        background-image: url('img/dbsz-response.png');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+    }
+}
+
+/* Subscribe button (below input) */
+.btn-subscribe {
+    display: inline-block;
+    background: #ffffff;
+    color: #0277bd; /* strong blue */
+    font-weight: 700;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-size: 15px;
+    box-shadow: 0 8px 20px rgba(2, 136, 209, 0.12);
+    transition: transform .12s ease, box-shadow .12s ease, filter .12s ease;
+    cursor: pointer;
+}
+
+.btn-subscribe:hover,
+.btn-subscribe:focus {
+    transform: translateY(-2px);
+    filter: brightness(0.98);
+    outline: none;
+}
+
+
+/* Social icons */
+.social-icons { margin-top: 12px; }
+.social-icons a { color: rgba(230,247,255,0.95); display: inline-block; }
+.social-icons .fab { font-size: 40px; margin: 0 15px; transition: transform .12s ease, color .12s ease; }
+.social-icons .fab:hover { transform: translateY(-3px); color: #ffffff; }
+.logo {
+    height: 80px;
+    margin-top: 20px;
+}
+
+/* Navbar */
+.navbar-custom {
+    /* solid, opaque navbar so the background video doesn't show through */
+    background: linear-gradient(90deg, #012a4a 0%, #013a63 100%);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.45);
+    padding: 0.5rem 1rem;
+    z-index: 1050; /* above video/overlay and matches Bootstrap fixed navbar stacking */
+}
+.navbar-custom .nav-link {
+    color: rgba(255,255,255,0.9);
+    font-weight: 600;
+}
+.navbar-custom .nav-link:hover { color: #e6f7ff; }
+.nav-logo { height: 36px; }
+
+.text-description {
+    letter-spacing: 2px;
+    font-family: sans-serif;    
+}
+
+/* Hero section */
+.hero {
+    min-height: calc(100vh - var(--navbar-height));
+    display: flex;
+    align-items: center;
+    color: #fff;
+    /* push content a bit lower so it's visually centered below the navbar */
+    padding-top: calc(var(--navbar-height) + 100px);
+    padding-bottom: 72px;
+}
+.hero .lead { max-width: 720px; margin: .75rem auto 1.5rem auto; color: rgba(255,255,255,0.98); font-size: clamp(18px, 2.2vw, 22px); }
+.hero-image { max-width: 520px; width: 100%; }
+
+/* Responsive heading */
+.hero .display-4 { font-size: clamp(32px, 4.8vw, 64px); line-height: 1.05; }
+
+/* Make form input more visible and proportionate */
+.hero form .form-control {
+    background: rgb(255, 255, 255);
+    border: 1px solid rgba(255, 255, 255, 0.959);
+    color: #fff;
+    padding: 14px 16px;
+    font-size: 16px;
+    box-shadow: none;
+}
+
+/* Center subscribe button below input and make it proportionate */
+.btn-subscribe {
+    display: block;
+    margin: 14px auto 0 auto; /* centered under input */
+    padding: 12px 24px;
+    font-size: 16px;
+    border-radius: 10px;
+}
+
+
+.form-control {
+    background: transparent !important;
+    color: #fff !important;
+}
+
+a .fab {
+    color: rgb(223, 221, 231);
+    font-size: 40px;
+    margin: 0 15px;
+}
+
+/* CTA button: improved colors, contrast, and responsive behavior */
+.btn-disponible {
+    display: inline-block;
+    background: linear-gradient(90deg, #4fc3f7 0%, #0288d1 100%);
+    color: #ffffff;
+    font-weight: 700;
+    border-radius: 36px;
+    padding: 12px 26px;
+    font-size: 15px;
+    box-shadow: 0 10px 24px rgba(2, 136, 209, 0.18), 0 2px 6px rgba(0, 0, 0, 0.16);
+    transition: transform .16s cubic-bezier(.2,.9,.2,1), box-shadow .16s ease, filter .12s ease;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-disponible:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 18px 40px rgba(2, 136, 209, 0.28), 0 8px 18px rgba(0, 0, 0, 0.22);
+    filter: brightness(1.04);
+    outline: none;
+    color: white;
+}
+
+.btn-disponible:active {
+    transform: translateY(-1px) scale(.998);
+}
+
+.btn-disponible:focus {
+    box-shadow: 0 0 0 5px rgba(3, 169, 244, 0.14);
+}
+

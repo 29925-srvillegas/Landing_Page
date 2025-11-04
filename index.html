@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Bootstrap4 Landing01</title>
+    <!-- BOOTSTRAP CDN -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
+        integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.2/css/all.css"
+        integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous">
+    <!-- CUSTOM CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <video autoplay muted loop id="myVideo" class="background-video">
+        <source src="img/video-dbsz.mp4" type="video/mp4">
+    </video>
+    <nav class="navbar navbar-expand-md navbar-dark navbar-custom fixed-top">
+        <a class="navbar-brand" href="index.html">
+            <img src="img/logo-bandai.png" alt="Bandai" class="nav-logo">
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#mainNav"
+            aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item active">
+                    <a class="nav-link" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#features">Features</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="hero" role="main">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-md-left text-center mb-4">
+                    <h1 class="display-4 font-weight-bold">Dragon BALL: Sparking ZERO</h1>
+                    <p class="lead text-description">Disfruta de combates épicos con tu roster favorito. Entra ahora y suscríbete para novedades y lanzamientos.</p>
+                    <form class="d-flex flex-column align-items-start" action="index.html">
+                        <input class="form-control rounded-0 my-2 w-100" type="email"
+                            placeholder="Introduce tu email">
+                        <button type="submit" class="btn btn-subscribe mt-3">Suscríbete</button>
+                    </form>
+                </div>
+                <div class="col-md-6 text-center">
+                    <img src="img/banner.png" class="img-fluid hero-image" alt="logo">
+                    <div class="mt-3">
+                        <button type="button" class="btn btn-disponible">Disponible ahora</button>
+                    </div>
+                    <ul class="list-unstyled list-inline mt-4 social-icons">
+                        <li class="list-inline-item">
+                            <a href="#" aria-label="Facebook">
+                                <i class="fab fa-discord"></i>
+                            </a>
+                        </li>
+                        <li class="list-inline-item">
+                            <a href="#" aria-label="Instagram">
+                                <i class="fab fa-steam"></i>
+                            </a>
+                        </li>
+                        <li class="list-inline-item">
+                            <a href="#" aria-label="Twitter">
+                                <i class="fab fa-playstation"></i>
+                            </a>
+                        </li>
+                        <li class="list-inline-item">
+                            <a href="#" aria-label="YouTube">
+                                <i class="fab fa-xbox"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Optional JS for Bootstrap (toggler/collapse) -->
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa2KfYlYd1Qq6Xr9W9WfQ2v3Q" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+
+</body>
+
+</html>
